@@ -19,6 +19,12 @@ The demo uses synthetic data only. It does not claim official Ghana traffic data
 - Shows delay saved and estimated person-minutes saved
 - Exposes assumptions clearly so judges can inspect the model
 
+## Demo Assets
+
+- Demo video: `docs/demo.webm`
+- Submission logo: `docs/logo.png`
+- Design concept: `docs/design-concept.png`
+
 ## Run Locally
 
 ```bash
