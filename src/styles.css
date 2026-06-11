@@ -615,15 +615,20 @@ small {
   background: #fff;
   border-top: 1px solid var(--line);
   display: grid;
-  gap: 18px;
-  grid-template-columns: 188px minmax(280px, 1fr) 190px;
-  padding: 18px 22px 16px;
+  gap: 12px;
+  grid-template-columns: minmax(150px, auto) minmax(180px, 1fr) minmax(132px, 150px);
+  padding: 16px;
+}
+
+.timeline-strip > * {
+  min-width: 0;
 }
 
 .timeline-control {
   align-items: center;
   display: flex;
-  gap: 9px;
+  gap: 6px;
+  min-width: 0;
 }
 
 .timeline-control button {
@@ -633,9 +638,9 @@ small {
   border-radius: 8px;
   color: var(--blue);
   display: inline-flex;
-  height: 38px;
+  height: 34px;
   justify-content: center;
-  width: 38px;
+  width: 34px;
 }
 
 .timeline-control .play-control {
@@ -662,15 +667,15 @@ small {
 .timeline-control strong {
   border: 1px solid var(--line);
   border-radius: 7px;
-  font-size: 14px;
-  padding: 8px 10px;
+  font-size: 13px;
+  padding: 7px 8px;
 }
 
 .timeline-chart {
   align-items: end;
   display: grid;
   gap: 3px;
-  grid-template-columns: repeat(8, minmax(26px, 1fr));
+  grid-template-columns: repeat(8, minmax(16px, 1fr));
   height: 96px;
 }
 
@@ -713,7 +718,7 @@ small {
   color: #334155;
   font-size: 14px;
   font-weight: 700;
-  padding: 10px 12px;
+  padding: 9px 10px;
 }
 
 .mode-switch .selected {
